@@ -1,0 +1,77 @@
+/* CSS Styling Reference for Hotel Reservation System */
+/* Note: Java Swing doesn't directly support CSS, but this file shows the styling approach used */
+
+/* Main Container */
+.main-container {
+    background-color: #f5f5fa;
+    padding: 15px;
+}
+
+/* Header */
+.header {
+    color: #2c3e50;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px 0 20px 0;
+}
+
+/* Buttons */
+.button-primary {
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.button-success {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.button-danger {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.button-purple {
+    background-color: #9b59b6;
+    color: white;
+}
+
+.button:hover {
+    opacity: 0.9;
+}
+
+/* Panels */
+.panel {
+    background-color: #fafafa;
+    border: 1px solid #c8c8c8;
+    border-radius: 4px;
+    padding: 15px;
+}
+
+.panel-title {
+    color: #34495e;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* Text Areas */
+.text-area {
+    font-family: 'Consolas', monospace;
+    font-size: 12px;
+    border: 1px solid #c8c8c8;
+    padding: 10px;
+}
+
+/* Input Fields */
+.input-field {
+    padding: 8px;
+    border: 1px solid #c8c8c8;
+    border-radius: 4px;
+    width: 200px;
+    height: 30px;
+}

@@ -1,0 +1,3 @@
+@echo off
+echo Running Hotel Reservation System...
+java HotelReservationSystem
